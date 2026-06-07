@@ -1,0 +1,801 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202606070847007P9YQ0</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260607084700U7UFTD</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Unidad Didáctica: Construyendo Paz: Comprendiendo el Posconflicto en Colombia</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1780837904696</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>0fd60b2b-5958-49c3-a285-7067fae52111</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página 1</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página 1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Página 1</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>0fd60b2b-5958-49c3-a285-7067fae52111</odePageId>
+      <odeBlockId>block-1780837927770-sralhbkxu</odeBlockId>
+      <blockName>Presentación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>0fd60b2b-5958-49c3-a285-7067fae52111</odePageId>
+          <odeBlockId>block-1780837927770-sralhbkxu</odeBlockId>
+          <odeIdeviceId>idevice-1780837927745-57aposzgj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>INTRODUCCIÓN <br />La enseñanza de las ciencias sociales enfrenta actualmente el desafío de promover aprendizajes significativos que permitan a los estudiantes comprender críticamente los fenómenos sociales, históricos y culturales que influyen en la realidad colombiana. Sin embargo, en muchos contextos educativos aún predominan metodologías tradicionales centradas en la memorización de contenidos, situación que dificulta la participación activa de los estudiantes y limita el desarrollo de competencias relacionadas con el análisis, la reflexión y la construcción de ciudadanía. <br />Dentro de esta problemática se encuentra la enseñanza del conflicto armado y el posconflicto en Colombia, temática que suele abordarse de manera superficial o exclusivamente desde datos históricos, impidiendo que los estudiantes comprendan sus implicaciones sociales, económicas, políticas y territoriales. Esta situación genera dificultades para interpretar la realidad nacional y para reconocer la importancia de la construcción de una cultura de paz basada en el respeto, la convivencia y la reconciliación. <br />Frente a esta necesidad, se propone el diseño de una unidad didáctica denominada “Construyendo Paz: Comprendiendo el Posconflicto en Colombia”, orientada a estudiantes de educación básica secundaria. La propuesta integra estrategias innovadoras mediadas por las Tecnologías de la Información y la Comunicación (TIC), especialmente mediante el uso de un Objeto Virtual de Aprendizaje (OVA) diseñado previamente, con el propósito de fortalecer los procesos de enseñanza y aprendizaje desde una perspectiva participativa, crítica y contextualizada. <br />La unidad didáctica se fundamenta en los lineamientos curriculares del Ministerio de Educación Nacional y en principios constructivistas que reconocen al estudiante como protagonista de su proceso formativo. De esta manera, se busca transformar una problemática identificada en la enseñanza de las ciencias sociales mediante recursos pedagógicos innovadores que favorezcan la comprensión de la realidad colombiana y la formación de ciudadanos comprometidos con la construcción de paz. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780837927745-57aposzgj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>INTRODUCCIÓN <br />La enseñanza de las ciencias sociales enfrenta actualmente el desafío de promover aprendizajes significativos que permitan a los estudiantes comprender críticamente los fenómenos sociales, históricos y culturales que influyen en la realidad colombiana. Sin embargo, en muchos contextos educativos aún predominan metodologías tradicionales centradas en la memorización de contenidos, situación que dificulta la participación activa de los estudiantes y limita el desarrollo de competencias relacionadas con el análisis, la reflexión y la construcción de ciudadanía. <br />Dentro de esta problemática se encuentra la enseñanza del conflicto armado y el posconflicto en Colombia, temática que suele abordarse de manera superficial o exclusivamente desde datos históricos, impidiendo que los estudiantes comprendan sus implicaciones sociales, económicas, políticas y territoriales. Esta situación genera dificultades para interpretar la realidad nacional y para reconocer la importancia de la construcción de una cultura de paz basada en el respeto, la convivencia y la reconciliación. <br />Frente a esta necesidad, se propone el diseño de una unidad didáctica denominada “Construyendo Paz: Comprendiendo el Posconflicto en Colombia”, orientada a estudiantes de educación básica secundaria. La propuesta integra estrategias innovadoras mediadas por las Tecnologías de la Información y la Comunicación (TIC), especialmente mediante el uso de un Objeto Virtual de Aprendizaje (OVA) diseñado previamente, con el propósito de fortalecer los procesos de enseñanza y aprendizaje desde una perspectiva participativa, crítica y contextualizada. <br />La unidad didáctica se fundamenta en los lineamientos curriculares del Ministerio de Educación Nacional y en principios constructivistas que reconocen al estudiante como protagonista de su proceso formativo. De esta manera, se busca transformar una problemática identificada en la enseñanza de las ciencias sociales mediante recursos pedagógicos innovadores que favorezcan la comprensión de la realidad colombiana y la formación de ciudadanos comprometidos con la construcción de paz. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780838257017-fgexmp0lo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Pagina 2</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Pagina 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Pagina 2</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780838257017-fgexmp0lo</odePageId>
+      <odeBlockId>block-1780838333497-wnozw1ahx</odeBlockId>
+      <blockName>¿Que?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780838257017-fgexmp0lo</odePageId>
+          <odeBlockId>block-1780838333497-wnozw1ahx</odeBlockId>
+          <odeIdeviceId>idevice-1780838333488-8t4t74c1f</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Contenidos, saberes y temas <br />Tema central: <br />Posconflicto en Colombia y construcción de una cultura de paz. <br />Subtemas <br />Concepto de conflicto armado.  <br />Antecedentes del conflicto colombiano.  <br />Acuerdo de Paz de 2016.  <br />Concepto de posconflicto.  <br />Impactos sociales, económicos y territoriales.  <br />Cultura de paz.  <br />Reconciliación y convivencia ciudadana.  <br />Participación de los jóvenes en la construcción de paz.  <br /> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780838333488-8t4t74c1f","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Contenidos, saberes y temas <br />Tema central: <br />Posconflicto en Colombia y construcción de una cultura de paz. <br />Subtemas <br />Concepto de conflicto armado.  <br />Antecedentes del conflicto colombiano.  <br />Acuerdo de Paz de 2016.  <br />Concepto de posconflicto.  <br />Impactos sociales, económicos y territoriales.  <br />Cultura de paz.  <br />Reconciliación y convivencia ciudadana.  <br />Participación de los jóvenes en la construcción de paz.  <br /> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780838468211-wpqi6nsy1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página 3</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página 3</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780838468211-wpqi6nsy1</odePageId>
+      <odeBlockId>block-1780838518260-tlhhc7msq</odeBlockId>
+      <blockName>¿Por que?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780838468211-wpqi6nsy1</odePageId>
+          <odeBlockId>block-1780838518260-tlhhc7msq</odeBlockId>
+          <odeIdeviceId>idevice-1780838518259-njzjxfm7q</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La propuesta surge como respuesta a la dificultad identificada en los estudiantes para comprender críticamente los procesos históricos y sociales relacionados con el conflicto y el posconflicto colombiano. <br />De acuerdo con los Lineamientos Curriculares de Ciencias Sociales del Ministerio de Educación Nacional (2002), es fundamental que los estudiantes desarrollen competencias para analizar su realidad social, comprender los fenómenos históricos y participar activamente en la construcción de una sociedad democrática. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780838518259-njzjxfm7q","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La propuesta surge como respuesta a la dificultad identificada en los estudiantes para comprender críticamente los procesos históricos y sociales relacionados con el conflicto y el posconflicto colombiano. <br />De acuerdo con los Lineamientos Curriculares de Ciencias Sociales del Ministerio de Educación Nacional (2002), es fundamental que los estudiantes desarrollen competencias para analizar su realidad social, comprender los fenómenos históricos y participar activamente en la construcción de una sociedad democrática. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780838601973-2gaql2146</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>página 4 </pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>página 4 </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780838601973-2gaql2146</odePageId>
+      <odeBlockId>block-1780838607447-jovgzdxhy</odeBlockId>
+      <blockName>¿Quien?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780838601973-2gaql2146</odePageId>
+          <odeBlockId>block-1780838607447-jovgzdxhy</odeBlockId>
+          <odeIdeviceId>idevice-1780838607445-1rhh9v4i9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Caracterización de la población <br />Estudiantes de grado noveno.  <br />Edades entre 14 y 16 años.  <br />Institución educativa de carácter oficial.  <br />Contexto sociocultural diverso.  <br />Conocimientos básicos sobre historia reciente de Colombia.  <br />Interés por herramientas digitales y recursos interactivos</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780838607445-1rhh9v4i9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Caracterización de la población <br />Estudiantes de grado noveno.  <br />Edades entre 14 y 16 años.  <br />Institución educativa de carácter oficial.  <br />Contexto sociocultural diverso.  <br />Conocimientos básicos sobre historia reciente de Colombia.  <br />Interés por herramientas digitales y recursos interactivos</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780838782118-nzfgzbslj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página 5</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página 5</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780838782118-nzfgzbslj</odePageId>
+      <odeBlockId>block-1780838791506-b0er31i6z</odeBlockId>
+      <blockName>¿Donde?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780838782118-nzfgzbslj</odePageId>
+          <odeBlockId>block-1780838791506-b0er31i6z</odeBlockId>
+          <odeIdeviceId>idevice-1780838791503-s054k15xa</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Ambientes de aprendizaje <br />Aula de clase.  <br />Sala de informática.  <br />Plataforma virtual institucional.  <br />Espacios colaborativos de aprendizaje.  <br />Trabajo autónomo desde casa mediante acceso al OVA.  <br /> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780838791503-s054k15xa","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Ambientes de aprendizaje <br />Aula de clase.  <br />Sala de informática.  <br />Plataforma virtual institucional.  <br />Espacios colaborativos de aprendizaje.  <br />Trabajo autónomo desde casa mediante acceso al OVA.  <br /> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780838853541-x6edhmu40</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página 6 </pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página 6 </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780838853541-x6edhmu40</odePageId>
+      <odeBlockId>block-1780838855524-g29vnhg1g</odeBlockId>
+      <blockName>¿Cuando?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780838853541-x6edhmu40</odePageId>
+          <odeBlockId>block-1780838855524-g29vnhg1g</odeBlockId>
+          <odeIdeviceId>idevice-1780838855523-8to9t4wyn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Secuencia de aprendizaje  </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Sesión 1  </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Exploración de saberes previos.  </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Conversatorio inicial.   </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Preguntas orientadoras.   </span></span><br /><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Socialización de conocimientos previos.  Sesión 2 <br />Comprensión conceptual. <br />Conflicto armado.  <br />Posconflicto.  <br />Acuerdo de Paz.  <br />Sesión 3 <br />Trabajo con el OVA. <br />Exploración de contenidos interactivos.  <br />Línea de tiempo.  <br />Recursos multimedia.  <br />Sesión 4 <br />Actividad colaborativa. <br />Análisis de casos.  <br />Debate guiado.  <br />Construcción colectiva de conclusiones.</span></span></p>
+<p><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Sesión 5 <br />Evaluación y reflexión. <br />Quiz interactivo.  <br />Reflexión escrita.  <br />Socialización de aprendizajes.  <br /> </span></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780838855523-8to9t4wyn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Secuencia de aprendizaje  </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Sesión 1  </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Exploración de saberes previos.  </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Conversatorio inicial.   </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Preguntas orientadoras.   </span></span><br /><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Socialización de conocimientos previos.  Sesión 2 <br />Comprensión conceptual. <br />Conflicto armado.  <br />Posconflicto.  <br />Acuerdo de Paz.  <br />Sesión 3 <br />Trabajo con el OVA. <br />Exploración de contenidos interactivos.  <br />Línea de tiempo.  <br />Recursos multimedia.  <br />Sesión 4 <br />Actividad colaborativa. <br />Análisis de casos.  <br />Debate guiado.  <br />Construcción colectiva de conclusiones.</span></span></p>\n<p><span dir=\"auto\" style=\"vertical-align: inherit;\"><span dir=\"auto\" style=\"vertical-align: inherit;\">Sesión 5 <br />Evaluación y reflexión. <br />Quiz interactivo.  <br />Reflexión escrita.  <br />Socialización de aprendizajes.  <br /> </span></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780838925525-3q317lc0t</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página 7</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página 7</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Página 7</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780838925525-3q317lc0t</odePageId>
+      <odeBlockId>block-1780838942982-6k9vge6uu</odeBlockId>
+      <blockName>¿Como?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780838925525-3q317lc0t</odePageId>
+          <odeBlockId>block-1780838942982-6k9vge6uu</odeBlockId>
+          <odeIdeviceId>idevice-1780838942979-6dnmki0ws</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Estrategias metodológicas <br />La metodología se fundamenta en el enfoque constructivista y en el aprendizaje significativo. <br />Rol del docente <br />Orientador del proceso.  <br />Facilitador del aprendizaje.  <br />Mediador de la reflexión crítica.  <br />Diseñador de experiencias educativas.  <br />Rol del estudiante <br />Participante activo.  <br />Investigador de su contexto.  <br />Constructor de conocimiento.  <br />Colaborador en actividades grupales.  <br />Estrategias <br />Aprendizaje basado en problemas.  <br />Análisis de casos.  <br />Trabajo colaborativo.  <br />Aprendizaje mediado por TIC.  <br />Uso de recursos audiovisuales.  <br />Uso del OVA diseñado en Canva.  <br /> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780838942979-6dnmki0ws","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Estrategias metodológicas <br />La metodología se fundamenta en el enfoque constructivista y en el aprendizaje significativo. <br />Rol del docente <br />Orientador del proceso.  <br />Facilitador del aprendizaje.  <br />Mediador de la reflexión crítica.  <br />Diseñador de experiencias educativas.  <br />Rol del estudiante <br />Participante activo.  <br />Investigador de su contexto.  <br />Constructor de conocimiento.  <br />Colaborador en actividades grupales.  <br />Estrategias <br />Aprendizaje basado en problemas.  <br />Análisis de casos.  <br />Trabajo colaborativo.  <br />Aprendizaje mediado por TIC.  <br />Uso de recursos audiovisuales.  <br />Uso del OVA diseñado en Canva.  <br /> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780839127702-6u0gllhst</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página 8</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página 8</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780839127702-6u0gllhst</odePageId>
+      <odeBlockId>block-1780839129664-9myllyaqh</odeBlockId>
+      <blockName>¿Para que?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780839127702-6u0gllhst</odePageId>
+          <odeBlockId>block-1780839129664-9myllyaqh</odeBlockId>
+          <odeIdeviceId>idevice-1780839129663-nd74bdl8a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Intencionalidades formativas <br />Cognitivas <br />Comprender el concepto de posconflicto y su importancia en la sociedad colombiana. <br />Procedimentales <br />Analizar información histórica y social mediante herramientas digitales. <br />Actitudinales <br />Promover el respeto, la convivencia pacífica, la empatía y la participación ciudadana. <br />Competencias a fortalecer <br />Pensamiento crítico.  <br />Competencia ciudadana.  <br />Competencia comunicativa.  <br />Competencia digital.  <br />Competencia investigativa.  </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780839129663-nd74bdl8a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Intencionalidades formativas <br />Cognitivas <br />Comprender el concepto de posconflicto y su importancia en la sociedad colombiana. <br />Procedimentales <br />Analizar información histórica y social mediante herramientas digitales. <br />Actitudinales <br />Promover el respeto, la convivencia pacífica, la empatía y la participación ciudadana. <br />Competencias a fortalecer <br />Pensamiento crítico.  <br />Competencia ciudadana.  <br />Competencia comunicativa.  <br />Competencia digital.  <br />Competencia investigativa.  </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780839295188-5idluxjv1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página 9 </pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página 9 </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780839295188-5idluxjv1</odePageId>
+      <odeBlockId>block-1780839300515-ec8kykn25</odeBlockId>
+      <blockName>OVA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780839295188-5idluxjv1</odePageId>
+          <odeBlockId>block-1780839300515-ec8kykn25</odeBlockId>
+          <odeIdeviceId>idevice-1780839300494-3aw6wz7c7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>RECURSO PRINCIPAL <br />Objeto Virtual de Aprendizaje (OVA) <br />Título: <br />El Posconflicto en Colombia y la Construcción de una Cultura de Paz <br />Enlace: <br />https://canva.link/14cciumndtxqhi6</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780839300494-3aw6wz7c7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>RECURSO PRINCIPAL <br />Objeto Virtual de Aprendizaje (OVA) <br />Título: <br />El Posconflicto en Colombia y la Construcción de una Cultura de Paz <br />Enlace: <br />https://canva.link/14cciumndtxqhi6</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780839395722-iekq7qmn9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página 10</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página 10</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Página 10</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780839395722-iekq7qmn9</odePageId>
+      <odeBlockId>block-1780839398512-m9bn99fcv</odeBlockId>
+      <blockName>evaluacion</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780839395722-iekq7qmn9</odePageId>
+          <odeBlockId>block-1780839398512-m9bn99fcv</odeBlockId>
+          <odeIdeviceId>idevice-1780839398508-l87fah692</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>COEVALUACIÓN <br />Los compañeros evaluarán la unidad didáctica teniendo en cuenta: <br />Claridad de los contenidos.  <br />Organización de las actividades.  <br />Uso pedagógico de las TIC.  <br />Innovación de la propuesta.  <br />Pertinencia de los recursos utilizados.  <br />Contribución al aprendizaje de las ciencias sociales.  <br /> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780839398508-l87fah692","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>COEVALUACIÓN <br />Los compañeros evaluarán la unidad didáctica teniendo en cuenta: <br />Claridad de los contenidos.  <br />Organización de las actividades.  <br />Uso pedagógico de las TIC.  <br />Innovación de la propuesta.  <br />Pertinencia de los recursos utilizados.  <br />Contribución al aprendizaje de las ciencias sociales.  <br /> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780839513353-53hesp8f0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página 11</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página 11</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780839513353-53hesp8f0</odePageId>
+      <odeBlockId>block-1780839515710-osaq212d6</odeBlockId>
+      <blockName>Concluciones</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780839513353-53hesp8f0</odePageId>
+          <odeBlockId>block-1780839515710-osaq212d6</odeBlockId>
+          <odeIdeviceId>idevice-1780839515707-sublefm8s</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La elaboración de la presente unidad didáctica permitió integrar los fundamentos teóricos de la didáctica de las ciencias sociales con una propuesta pedagógica innovadora orientada a la solución de una problemática real de enseñanza y aprendizaje. La dificultad identificada en la comprensión del conflicto y el posconflicto colombiano encuentra una alternativa de solución mediante el uso de estrategias activas y recursos digitales que fortalecen la participación y el pensamiento crítico de los estudiantes. <br />Uno de los principales valores agregados de esta propuesta radica en la articulación entre la unidad didáctica y el Objeto Virtual de Aprendizaje previamente diseñado. Esta integración favorece la incorporación de las Tecnologías de la Información y la Comunicación como herramientas pedagógicas que enriquecen la experiencia educativa, promueven la autonomía del estudiante y facilitan la comprensión de contenidos complejos mediante recursos interactivos y visuales. <br />La propuesta resulta innovadora porque supera los modelos tradicionales centrados exclusivamente en la transmisión de información, incorporando metodologías constructivistas, actividades colaborativas, análisis de situaciones reales y recursos digitales interactivos. De esta manera, los estudiantes se convierten en protagonistas de su propio aprendizaje y desarrollan competencias fundamentales para comprender su entorno social. <br />Finalmente, esta unidad didáctica aporta significativamente a la didáctica de las ciencias sociales al ofrecer una estrategia contextualizada, pertinente y adaptable a diferentes escenarios educativos. Asimismo, contribuye a la formación de ciudadanos críticos, reflexivos y comprometidos con la construcción de una cultura de paz, fortaleciendo el papel de la educación como herramienta de transformación social. <br /> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780839515707-sublefm8s","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La elaboración de la presente unidad didáctica permitió integrar los fundamentos teóricos de la didáctica de las ciencias sociales con una propuesta pedagógica innovadora orientada a la solución de una problemática real de enseñanza y aprendizaje. La dificultad identificada en la comprensión del conflicto y el posconflicto colombiano encuentra una alternativa de solución mediante el uso de estrategias activas y recursos digitales que fortalecen la participación y el pensamiento crítico de los estudiantes. <br />Uno de los principales valores agregados de esta propuesta radica en la articulación entre la unidad didáctica y el Objeto Virtual de Aprendizaje previamente diseñado. Esta integración favorece la incorporación de las Tecnologías de la Información y la Comunicación como herramientas pedagógicas que enriquecen la experiencia educativa, promueven la autonomía del estudiante y facilitan la comprensión de contenidos complejos mediante recursos interactivos y visuales. <br />La propuesta resulta innovadora porque supera los modelos tradicionales centrados exclusivamente en la transmisión de información, incorporando metodologías constructivistas, actividades colaborativas, análisis de situaciones reales y recursos digitales interactivos. De esta manera, los estudiantes se convierten en protagonistas de su propio aprendizaje y desarrollan competencias fundamentales para comprender su entorno social. <br />Finalmente, esta unidad didáctica aporta significativamente a la didáctica de las ciencias sociales al ofrecer una estrategia contextualizada, pertinente y adaptable a diferentes escenarios educativos. Asimismo, contribuye a la formación de ciudadanos críticos, reflexivos y comprometidos con la construcción de una cultura de paz, fortaleciendo el papel de la educación como herramienta de transformación social. <br /> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780839589958-46u7v5yf0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página 12</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página 12</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Página 12</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780839589958-46u7v5yf0</odePageId>
+      <odeBlockId>block-1780839600083-qu6bnfijg</odeBlockId>
+      <blockName>Referencias</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780839589958-46u7v5yf0</odePageId>
+          <odeBlockId>block-1780839600083-qu6bnfijg</odeBlockId>
+          <odeIdeviceId>idevice-1780839600082-5lpnyha1e</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Ministerio de Educación Nacional. (2002). Lineamientos curriculares de ciencias sociales. Ministerio de Educación Nacional. <br />Rodríguez Jiménez, J. M. (2008). Algunas teorías para el diseño instructivo de unidades didácticas. RED. Revista de Educación a Distancia, 20, 1-17. <br />Sanmartí, N. (2005). La unidad didáctica en el paradigma constructivista. En G. A. Perafán et al. Unidades didácticas en ciencias y matemáticas. Cooperativa Editorial Magisterio. <br />Vílchez González, J., &amp; Perales Palacios, F. (2018). El diseño de unidades didácticas en la formación inicial de profesores de ciencias: validación de una rúbrica. Perspectiva Educacional, 57(2), 70-98. <br />Arana Hernández, D., &amp; Gutiérrez Giraldo, M. (2021). La enseñanza de la historia y las ciencias sociales en la educación primaria en Colombia: de las políticas curriculares a las prácticas educativas. Educar em Revista, 37, 1-20. <br />Rodríguez Ávila, S. P., &amp; Acosta Jiménez, W. A. (2007). La emergencia de la didáctica de las ciencias sociales: ¿campo en consolidación o en disgregación? Revista Folios, 25, 37-52. <br /> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780839600082-5lpnyha1e","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Ministerio de Educación Nacional. (2002). Lineamientos curriculares de ciencias sociales. Ministerio de Educación Nacional. <br />Rodríguez Jiménez, J. M. (2008). Algunas teorías para el diseño instructivo de unidades didácticas. RED. Revista de Educación a Distancia, 20, 1-17. <br />Sanmartí, N. (2005). La unidad didáctica en el paradigma constructivista. En G. A. Perafán et al. Unidades didácticas en ciencias y matemáticas. Cooperativa Editorial Magisterio. <br />Vílchez González, J., &amp; Perales Palacios, F. (2018). El diseño de unidades didácticas en la formación inicial de profesores de ciencias: validación de una rúbrica. Perspectiva Educacional, 57(2), 70-98. <br />Arana Hernández, D., &amp; Gutiérrez Giraldo, M. (2021). La enseñanza de la historia y las ciencias sociales en la educación primaria en Colombia: de las políticas curriculares a las prácticas educativas. Educar em Revista, 37, 1-20. <br />Rodríguez Ávila, S. P., &amp; Acosta Jiménez, W. A. (2007). La emergencia de la didáctica de las ciencias sociales: ¿campo en consolidación o en disgregación? Revista Folios, 25, 37-52. <br /> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
